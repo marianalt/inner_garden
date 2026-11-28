@@ -11,8 +11,7 @@ Cada conquista dá uma estrela e o jardim em pixel art vai crescendo.
 
 Abre o ficheiro `index.html` no navegador (com duplo clique). Não é preciso instalar nada.
 
-No telemóvel, a forma mais simples é publicar a pasta num serviço de alojamento estático gratuito
-(por exemplo GitHub Pages ou Netlify) e adicionar o site ao ecrã principal.
+No telemóvel, podes adicionar o site ao ecrã principal.
 
 > Nota: os dados ficam no navegador e no dispositivo onde usas a app. Se limpares os dados do navegador, as estrelas perdem-se.
 > Para te protegeres, usa **Conquistas → Guardar cópia** de vez em quando. Isso cria um ficheiro `jardim-interior-AAAA-MM-DD.json`
