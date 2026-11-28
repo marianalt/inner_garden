@@ -29,12 +29,12 @@ js/garden.js      desenho e animações do jardim (canvas 120x96)
 js/app.js         interface: ecrã principal, formulário, histórico, coleção
 ```
 
-## Como expandir
+## Como expandir - future work
 
-**Nova sugestão de conquista:** acrescenta uma linha a `suggestions` em `js/data.js`.
+**Nova conquista:** linha em `suggestions`, em `js/data.js`.
 
 **Novo elemento no jardim:**
-1. Desenha-o em `js/sprites.js`: cada letra é uma cor da paleta e `.` é transparente.
+1. Desenho em `js/sprites.js`: cada letra é uma cor da paleta e `.` é transparente.
    ```js
    bird: { grid: [
      '.pp.',
@@ -42,5 +42,5 @@ js/app.js         interface: ecrã principal, formulário, histórico, coleção
      '.pp.'
    ] },
    ```
-2. Acrescenta-o a `unlockables` em `js/data.js`, com o custo em estrelas e a posição (`place`).
+2. Acrescentar a `unlockables` em `js/data.js`, com o custo em estrelas e a posição (`place`).
    A posição `[x, y]` é o ponto da base do desenho, num jardim de 120×96 pixels.
